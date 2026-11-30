@@ -1,17 +1,17 @@
 # Vocal Forge
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/vocal-forge/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/vocal-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/vocal-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/vocal-forge/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/vocal-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/vocal-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/vocal-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/vocal-forge/)
 
-> Sculpt studio-ready lead vocals, stereo harmonies, and broadcast voice in a native 16-module rack and DAW VST3 plugin.
+> Lead vocals, harmonies, and broadcast voice in one 16-module VST3 rack.
 
-Free Community Edition vocal effects VST3 software with 16 modules including Pitch Tune, De-Esser, Opto Comp, Tube Pre, Air Exciter, Harmonizer, and Shimmer Reverb.
+Free Community Edition vocal effects VST3 software and 16-module rack — Pitch Tune, De-Esser, Opto Comp, Tube Pre, Formant, Harmonizer, Shimmer Reverb, and 28 presets.
 
-Arrange sixteen allocation-free vocal processors—from Breath Gate, Pitch Tune, De-Esser, and De-Harsh to Opto Comp, Tube Pre, 5-Band Vocal EQ, Air Exciter, Formant, Dual-Voice Harmonizer, Doubler, Dimension, Radio FX, Auto-Ducking Delay, Shimmer Reverb, and True Limiter—in a native desktop app and DAW VST3 plugin.
+Arrange sixteen real-time vocal processors—from Breath Gate, Pitch Tune, De-Esser, and De-Harsh to Opto Comp, Tube Pre, 5-Band Vocal EQ, Air Exciter, Formant, Dual-Voice Harmonizer, Doubler, Dimension, Radio FX, Auto-Ducking Delay, Shimmer Reverb, and True Limiter—in one offline desktop app and DAW VST3 plugin across Windows, macOS, and Linux.
 
 **Vocal Forge Community Edition is free to download and use.** Standalone desktop app and DAW VST3 plugin for Windows, Linux, and macOS with all 16 vocal modules, 28 factory presets, A/B compare, and C2-C6 pitch monitor free forever.
 
-[Download Community Edition](https://hannes-software.com/vocal-forge/download/) · [Product guide](https://hannes-software.com/vocal-forge/) · [Help](https://hannes-software.com/vocal-forge/help/) · [Report a bug](https://github.com/hannes-wan/vocal-forge-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/vocal-forge/download/) · [Watch demo](https://hannes-software.com/watch/vocal-forge/) · [Product guide](https://hannes-software.com/vocal-forge/) · [Help](https://hannes-software.com/vocal-forge/help/) · [Report a bug](https://github.com/hannes-wan/vocal-forge-official/issues/new?template=bug_report.yml)
 
 ## Download Vocal Forge 0.1.1
 
@@ -28,15 +28,16 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Vocal Forge exists
 
-Vocal Forge is a native desktop vocal effects workstation and DAW VST3 plugin built for vocalists, producers, podcasters, and mix engineers who want complete 16-stage vocal polish, animated OLED visual feedback, instant A/B compare, and 28 curated presets without subscriptions or iLok.
+Vocal Forge is a native offline desktop vocal effects rack and DAW VST3 plugin built for singers, producers, podcasters, and mix engineers who want 16 reorderable vocal stages, clear visual metering, instant A/B compare, and 28 presets—Free Community Edition with an optional one-time Pro upgrade and no subscriptions.
 
 > **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
 
-### One luminous vocal workbench from live booth monitoring to final DAW mix
+### One 16-module vocal workbench from live booth monitoring to final DAW mix
 
 Vocal Forge unifies sixteen studio vocal processors, animated OLED visualizers, instant A/B comparison, and 28 presets in one lightweight native app and VST3 plugin.
 
@@ -132,7 +133,7 @@ Vocal Forge is a 16-module native studio vocal effects processor and DAW VST3 pl
 <details>
 <summary><strong>Does Vocal Forge include both a standalone desktop app and a DAW VST3 plugin?</strong></summary>
 
-Yes. Both the standalone vocal workbench and the DAW VST3 plugin share the exact same allocation-free 16-module DSP engine and portable state format. Every DAW project recalls its complete vocal chain independently.
+Yes. Both the standalone vocal workbench and the DAW VST3 plugin share the exact same real-time 16-module DSP engine and portable state format. Every DAW project recalls its complete vocal chain independently.
 
 </details>
 
