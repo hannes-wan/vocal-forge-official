@@ -1,7 +1,7 @@
 **Vocal Forge Community Edition is free to download and use.**
 
-Vocal Forge 0.1.0 launches the 16-module native studio vocal effects rack and DAW VST3 plugin with Pitch Tune, De-Esser, De-Harsh, Opto Comp, Tube Pre, Vocal EQ, oversampled Air Exciter, Formant Shifter, Dual-Voice Harmonizer, ADT Doubler, Dimension Chorus, Radio FX, Auto-Ducking Delay, Shimmer Reverb, True Limiter, and 28 curated vocal presets.
+Vocal Forge 0.1.1 refines the native vocal effects rack, Audio Unit and VST3 plugins, and playback-core/mix-core studio engine with responsive SplitPane ergonomics.
 
-- Ships 16 zero-allocation studio vocal processors in drag-and-drop signal order with real-time luminous OLED visualizers, instant A/B comparison, and 28 factory presets across Pop, R&B/Rap, Rock/Live, Broadcast, Choir, and Creative FX.
-- Includes a C2–C6 vocal pitch monitor with singing register readouts (Bass, Bari, Tenor, Alto, Soprano) and three built-in vocal audition phrases (Soul Lead, Pop Hook, Podcast).
-- Bundles both the standalone native desktop rack and the DAW VST3 plugin for Linux, Windows, and macOS (Apple Silicon and Intel).
+- Synchronizes Audio Unit (AU) and VST3 plugin host integration with the standalone pitch, de-esser, formant, and vocal-chain DSP rack.
+- Upgrades playback-core and mix-core master bus staging with smoother monitoring, preset switching, and resizable SplitPane layout proportions.
+- Delivers unified native Rust desktop builds and Store packaging on version 0.1.1.
